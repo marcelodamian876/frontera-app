@@ -1,5 +1,5 @@
 Frontera 1.1
-cache frontera-1.1-1d33d06708-drive
-armada 2026-12-16 15:55 (Monterrey)
+cache frontera-1.1-735ea912b8-drive
+armada 2026-12-16 22:11 (Monterrey)
 datos: hoja de Google (datos-drive.js)
 ruta: /frontera-app/

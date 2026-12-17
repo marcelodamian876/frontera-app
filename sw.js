@@ -1,7 +1,7 @@
-// Frontera · service worker · frontera-1.1-1d33d06708-drive
+// Frontera · service worker · frontera-1.1-735ea912b8-drive
 // La app (este HTML, el manifiesto y los íconos) se guarda en el teléfono: primero lo guardado, así abre sin señal.
 // Las letras de Google se guardan la primera vez que bajan. Lo que va a la hoja de Google nunca se guarda aquí.
-const CACHE = "frontera-1.1-1d33d06708-drive";
+const CACHE = "frontera-1.1-735ea912b8-drive";
 const APP = ["./", "index.html", "manifest.webmanifest", "iconos/icono-32.png", "iconos/icono-180.png", "iconos/icono-192.png", "iconos/icono-512.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(APP)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {
